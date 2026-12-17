@@ -1,0 +1,6 @@
+[gd_resource type="Resource" script_class="MovementData" format=3 uid="uid://em0jteqp6x3e"]
+
+[ext_resource type="Script" uid="uid://bcemh2fmyxxko" path="res://scripts/movement_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")

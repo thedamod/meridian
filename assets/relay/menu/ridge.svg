@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="2560" height="1440" viewBox="0 0 1280 720">
+  <title>Meridian — the signal across the spillway</title>
+  <defs>
+    <path id="spark" d="M0-8Q.7-.7 6 0Q.7.7 0 8Q-.7.7-6 0Q-.7-.7 0-8"/>
+    <path id="grove" d="M-4 6Q-6-2 0-4Q1-12 8-9C12-23 24-18 24-9Q30-11 31-5Q37-6 38 5V10H-4Z"/>
+    <g id="vine">
+      <path d="M-2 0Q8 31 2 51T2 96Q-5 79 0 51T-5 0Z"/>
+      <path d="M2 19Q-19 19-19 2Q-3 3 2 19M2 30Q4 11 22 10Q20 27 2 30M3 43Q-13 42-16 23Q-1 24 3 43M2 54Q4 36 18 35Q18 49 2 54M-1 65Q-14 63-15 49Q-4 49-1 65M-2 78Q2 60 13 60Q13 72-2 78M1 95Q-8 89-10 74Q1 79 1 95M1 93Q13 102 6 113Q-3 108 1 93"/>
+    </g>
+    <g id="bud">
+      <path fill="none" stroke="#647a71" stroke-width="1.6" d="M0 0Q-4-16 3-29"/>
+      <path fill="#6d867d" d="M-1-6Q-10-8-11-18Q-1-16-1-6M0-13Q4-23 10-21Q8-14 0-13"/>
+      <path fill="#d2bb92" d="M3-24Q-5-29 1-33Q6-38 8-31Q8-27 3-24"/>
+    </g>
+    <g id="dish">
+      <path d="M-102 0Q0 85 102 0Q0 121-102 0"/>
+      <path fill="none" stroke-width="2.5" d="M-100 1L0-64 100 1M-69 23L0-64 69 23M0-64V47"/>
+      <path d="M-6-70H6V-56H-6ZM-2-78H2V-68H-2Z"/>
+      <circle cy="51" r="13"/>
+    </g>
+    <g id="frond">
+      <path d="M0 0Q-5-48 21-69Q-2-45 3 0Z"/>
+      <path d="M2-13Q-14-19-16-40Q-3-36 2-13M3-26Q-9-33-8-53Q2-48 3-26M7-43Q-2-51 4-65Q10-59 7-43M13-57Q8-69 23-77Q22-65 13-57M10-50Q24-65 37-59Q26-50 10-50M5-36Q16-53 34-47Q23-37 5-36M2-19Q8-39 30-34Q16-22 2-19M2-6Q8-24 26-20Q17-9 2-6"/>
+    </g>
+    <!-- Only the menu side is shaded, so every page has the same contrast. -->
+    <linearGradient id="shade">
+      <stop stop-color="#10181d" stop-opacity=".97"/>
+      <stop offset=".45" stop-color="#121d22" stop-opacity=".8"/>
+      <stop offset=".72" stop-color="#17272c" stop-opacity=".61"/>
+      <stop offset=".91" stop-color="#18282b" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#18282b" stop-opacity="0"/>
+    </linearGradient>
+    <g id="swifts" fill="none" stroke="#485e62" stroke-linecap="round">
+      <path stroke-width="2" d="M0 0Q9-1 13 6Q19-2 28-3"/>
+      <path stroke-width="1.6" d="M-22 18Q-16 16-12 21Q-9 15-3 15M22 25Q26 24 29 27Q31 22 36 22"/>
+    </g>
+  </defs>
+
+  <!-- The ridge at dusk. -->
+  <path fill="#778d95" d="M0 0H1280V720H0Z"/>
+  <circle cx="715" cy="291" r="416" fill="#829a9f"/>
+  <circle cx="715" cy="291" r="316" fill="#90a6a8"/>
+  <circle cx="715" cy="291" r="244" fill="#9fb3b3"/>
+  <circle cx="715" cy="291" r="165" fill="#e8e8db"/>
+  <path fill="#dedfd3" d="M569 249Q574 206 616 177Q646 153 683 146Q645 156 607 201T569 249M723 146Q823 157 856 255Q811 165 723 146"/>
+  <g fill="none" stroke="#edf0e5">
+    <circle cx="715" cy="291" r="193" stroke-opacity=".7"/>
+    <circle cx="715" cy="291" r="244" stroke-opacity=".45"/>
+    <path d="M715 77V119M697 98H733M908 282V300M900 291H916"/>
+  </g>
+  <g fill="#f7f5e7">
+    <circle cx="715" cy="98" r="3.8"/>
+    <circle cx="856" cy="91.86" r="5.4"/>
+    <use xlink:href="#spark" transform="translate(555 111) scale(1.35)"/>
+    <use xlink:href="#spark" x="988" y="148"/>
+    <use xlink:href="#spark" transform="translate(1039 82) scale(.55)"/>
+    <use xlink:href="#spark" transform="translate(466 272) scale(.55)"/>
+    <use xlink:href="#spark" transform="translate(1148 237) scale(.69)"/>
+    <circle cx="625" cy="59" r="1.6"/><circle cx="805" cy="93" r="1.25"/>
+    <circle cx="581" cy="143" r="1"/><circle cx="957" cy="113" r="1"/>
+    <circle cx="1083" cy="226" r="1.4"/><circle cx="784" cy="96" r="1"/>
+    <circle cx="523" cy="174" r="2"/><circle cx="1025" cy="171" r="1.3"/>
+    <circle cx="899" cy="62" r="1"/><circle cx="1175" cy="174" r="1.7"/>
+    <circle cx="1098" cy="135" r="1.2"/><circle cx="1082" cy="139" r="1"/>
+  </g>
+  <g fill="#cfdbd6">
+    <path d="M303 341Q340 338 372 322Q393 272 426 295C457 244 526 255 546 292Q584 273 605 312Q642 319 661 338Q544 348 303 341"/>
+    <path d="M787 266Q851 264 880 246C889 225 905 221 923 225Q940 180 983 171C1032 165 1061 195 1067 237Q1092 224 1115 251Q1121 263 1172 266Q974 275 787 266"/>
+    <path d="M966 326Q1030 322 1092 311Q1121 296 1154 301Q1172 273 1217 278Q1261 243 1280 249V349Z"/>
+    <path d="M561 216Q589 214 611 210Q628 194 654 204Q670 210 700 212Q645 220 561 216"/>
+    <ellipse cx="851" cy="277" rx="26" ry="1.7"/>
+    <ellipse cx="650" cy="226" rx="18" ry="1.4"/>
+  </g>
+  <use xlink:href="#swifts" transform="translate(792 194) rotate(7) scale(.78)"/>
+  <use xlink:href="#swifts" transform="translate(857 177) scale(.43)"/>
+  <path fill="#b1c1bd" d="M0 330Q288 413 509 352C612 297 674 378 761 348C810 332 830 299 882 309S964 353 1053 323Q1140 293 1280 305V720H0Z"/>
+  <path fill="#94aaa9" d="M0 305C316 295 373 342 498 373S691 431 801 386S997 331 1060 350S1200 324 1280 312V720H0Z"/>
+  <path fill="#819998" d="M0 316Q209 328 328 360C410 382 506 387 575 415Q735 472 845 409T1060 396Q1182 363 1280 363V720H0Z"/>
+  <path fill="#b4c3bd" d="M350 396Q438 409 598 388T945 384Q818 382 677 400T350 396"/>
+
+  <!-- Relay station above the valley. -->
+  <g transform="translate(693 320) scale(.78) translate(-939 -288)">
+    <g fill="#42585b" stroke="#42585b" stroke-linejoin="round">
+      <use xlink:href="#dish" transform="translate(939 288) rotate(-25)"/>
+      <path d="M953 333H968L976 401H944Z"/>
+      <path fill="none" stroke-width="2.5" d="M952 352L929 397M969 364L990 397M935 369H987M935 374H987"/>
+      <path d="M870 436V405Q870 401 874 401H924V389H992V410H1014V441Z"/>
+      <path fill="none" stroke-width="2" d="M895 402V391H923M1003 416V359M996 372H1010M999 364H1007"/>
+    </g>
+    <path fill="#fff0ca" d="M932 396h5v7h-5zm10 0h5v7h-5zm34 0h8v7h-8zm-80 13h4v5h-4z"/>
+    <circle cx="906" cy="217.3" r="3.5" fill="#edb583"/>
+  </g>
+  <g fill="#5d7775">
+    <path d="M0 560C266 561 486 527 583 450Q634 405 691 416C771 408 809 481 885 477Q1080 437 1280 414V720H0Z"/>
+    <use xlink:href="#grove" transform="translate(577 462) skewY(-33) scale(.85)"/>
+    <use xlink:href="#grove" transform="translate(608 439) skewY(-24) scale(.84)"/>
+    <use xlink:href="#grove" transform="translate(755 435) skewY(23) scale(.91)"/>
+    <use xlink:href="#grove" transform="translate(786 449) skewY(28) scale(1.4)"/>
+    <use xlink:href="#grove" transform="translate(831 474) skewY(9) scale(1.5)"/>
+  </g>
+  <path fill="#6e8883" d="M0 402Q206 370 371 431Q646 549 972 561V720H0Z"/>
+  <path fill="#8ba19d" d="M478 493Q661 503 783 487T982 481Q870 482 790 498T478 493M680 514Q756 503 843 506Q779 519 680 514"/>
+  <path fill="#496463" d="M0 447Q256 424 390 492C615 597 787 538 910 507Q1067 467 1280 482V720H0Z"/>
+  <path fill="none" stroke="#263b3e" stroke-width="3" d="M332 551Q659 707 964 538M332 554Q620 685 958 520"/>
+  <g fill="#344d4c">
+    <path d="M0 488Q328 495 470 558T1280 604V720H0Z"/>
+    <use xlink:href="#grove" transform="translate(419 550) skewY(19) scale(1.6)"/>
+    <use xlink:href="#grove" transform="translate(477 569) skewY(24) scale(2)"/>
+    <use xlink:href="#grove" transform="translate(547 599) skewY(16) scale(1.1)"/>
+    <use xlink:href="#grove" transform="translate(585 613) skewY(7) scale(1.5)"/>
+  </g>
+  <path fill="#283e40" d="M0 535Q207 514 403 598C563 663 690 674 1280 603V720H0Z"/>
+
+  <!-- The broken end of the aqueduct. -->
+  <path fill="none" stroke="#243638" stroke-width="8" stroke-linejoin="round"
+        d="M1102 447V371Q1102 361 1112 361H1280M1102 406H1280M1192 361V468"/>
+  <path fill="none" stroke="#b6c7bc" stroke-width="2" d="M1098 438V371Q1098 357 1112 357H1280"/>
+  <path fill="#1e3034" d="M938 482H1280V720H1246Q1246 553 1136 553T1026 720H938Z"/>
+  <path fill="#34494a" d="M922 482H1280V535H1126Q983 535 983 710V720H922Z"/>
+  <path fill="#2a3e41" d="M915 491H1280V512H935V720H920Z"/>
+  <path fill="#425657" d="M912 489H1021V511Q1021 522 1009 522H924Q912 522 912 511ZM925 532H951V720H925Z"/>
+  <path fill="#152528" d="M888 452H1280V499H911Q888 499 888 477Z"/>
+  <path fill="#304447" d="M875 457Q875 445 890 445H1280V482H884Q875 482 875 473Z"/>
+  <path fill="#536865" d="M876 456Q876 444 891 444H1280V454H890Q882 454 876 461Z"/>
+  <path fill="#b1bfb2" d="M878 450Q882 443 892 443H1139L892 447Q882 447 878 450"/>
+  <path fill="none" stroke="#283a3e" stroke-width="2" d="M974 455V482M1112 454V482M1218 454V482"/>
+  <path fill="#1c2f33" d="M977 549H1041Q998 566 977 629Z"/>
+  <g fill="#2b4945">
+    <use xlink:href="#frond" transform="translate(1177 451) rotate(-41) scale(1.28)"/>
+    <use xlink:href="#frond" transform="translate(1205 451) rotate(8) scale(1.77)"/>
+    <use xlink:href="#frond" transform="translate(1264 454) rotate(-12) scale(1.18)"/>
+  </g>
+  <g fill="#162d2e">
+    <use xlink:href="#frond" transform="translate(1169 450) rotate(-67) scale(.96)"/>
+    <use xlink:href="#frond" transform="translate(1200 454) rotate(-37) scale(1.15)"/>
+    <use xlink:href="#frond" transform="translate(1192 448) rotate(30) scale(1.1)"/>
+    <path d="M1090 451Q1103 436 1123 440Q1140 418 1161 435Q1185 425 1209 438Q1241 408 1280 407V468Q1259 487 1234 469Q1205 488 1188 465Q1146 482 1136 456Q1104 463 1090 451"/>
+    <use xlink:href="#vine" transform="translate(1161 449) scale(.86)"/>
+    <use xlink:href="#vine" transform="translate(1197 456) scale(1.44)"/>
+    <use xlink:href="#vine" transform="translate(1236 445) scale(.65)"/>
+  </g>
+  <use xlink:href="#bud" transform="translate(1124 446) rotate(-19) scale(1.2)"/>
+  <use xlink:href="#bud" transform="translate(1135 445) rotate(9) scale(.8)"/>
+  <path fill="#3e6156" d="M936 446Q956 430 974 445Q990 444 1000 458Q997 469 982 467Q966 483 948 463Q930 470 921 453Z"/>
+  <use xlink:href="#vine" fill="#3e6156" transform="translate(967 455) scale(.72)"/>
+  <use xlink:href="#vine" fill="#3e6156" transform="translate(936 455) scale(.4)"/>
+
+  <!-- The courier watches the relay from the parapet. -->
+  <ellipse cx="978" cy="446" rx="99" ry="4" fill="#18282b" opacity=".6"/>
+  <g fill="#16232a">
+    <!-- Bent knee and far boot. -->
+    <path d="M990 407L935 357Q922 344 915 357L899 427 922 434 931 390 972 436Z"/>
+    <path fill="#324047" d="M898 427L913 361Q918 346 929 352Q922 353 919 366L905 427Z"/>
+    <path fill="#141e23" d="M900 415L923 424 921 445H881Q878 435 891 433Z"/>
+    <!-- Near leg over the edge. -->
+    <path d="M977 402Q991 393 1017 398Q1032 435 1007 443Q986 448 950 438L890 424Q880 460 862 508L834 502 857 405Q860 389 877 390Z"/>
+    <path fill="#2a3940" d="M838 483L857 405Q860 389 877 390L977 402 966 418 881 406Q872 403 870 413L848 486Z"/>
+    <path fill="#45545a" d="M835 487L867 495 863 508 831 499Z"/>
+    <path fill="#d19970" d="M835 501L857 507 852 520 831 514Z"/>
+    <path fill="#122026" d="M829 508L858 515 853 536 801 526Q800 517 809 516L823 515Z"/>
+    <path fill="#61706e" d="M801 522L854 532 853 536 801 526Z"/>
+    <!-- Resting arm and glove. -->
+    <path fill="#c38762" d="M964 328L926 346 916 344Q910 344 907 351L904 361Q905 366 909 361L915 355 924 353 930 359 957 348Z"/>
+    <path d="M975 296Q961 295 955 310L945 329 927 341 936 359 983 341Z"/>
+    <path fill="#adb7b1" d="M929 340L935 336 945 353 937 358Z"/>
+    <!-- Collar, jacket and pack. -->
+    <path fill="#b47a58" d="M971 253L1001 247 1007 290 973 300Z"/>
+    <path fill="#233136" d="M968 288Q985 275 1007 284C1027 302 1017 350 1029 384L1038 414Q998 424 953 402Q966 359 957 332Q950 304 968 288Z"/>
+    <path fill="#35464b" d="M974 284Q951 303 960 333L968 367Q970 375 959 397L949 393Q961 375 953 340Q941 302 962 287Z"/>
+    <path d="M1001 296Q1024 284 1036 306L1052 361Q1055 378 1042 381L1014 386 997 306Z"/>
+    <path fill="#35454a" d="M1010 299Q1024 291 1030 307L1035 323 1013 329Z"/>
+    <path fill="#c9946c" d="M1024 311L1030 318 1024 325 1018 318Z"/>
+    <path d="M979 307Q970 317 980 341L1001 378 1035 434 1057 423 1026 363 1011 312Q998 290 979 307Z"/>
+    <path fill="#314046" d="M977 311Q973 324 994 359L1042 429 1034 432 993 370Q972 338 974 320Z"/>
+    <path fill="#b5bfba" d="M1028 421L1050 410 1057 424 1036 435Z"/>
+    <path fill="#e4b58d" d="M1038 434L1056 425 1063 433Q1082 435 1084 443H1043Z"/>
+    <!-- Face in three-quarter rear profile. -->
+    <path fill="#e4b58d" d="M948 234Q945 258 940 263L947 266Q949 284 960 283L986 276 995 239Z"/>
+    <path fill="#be8766" d="M963 255L978 250 982 277 966 282Q970 275 963 255Z"/>
+    <path fill="#1b2327" d="M944 239Q934 238 930 228Q939 232 947 222Q939 224 935 219Q948 220 956 211Q966 202 980 206Q974 201 968 200Q984 197 992 206Q1016 207 1021 230Q1025 249 1015 258L1018 266 1009 263 1005 277Q986 276 978 265Q967 257 965 246L958 256 956 241Q945 250 940 247Z"/>
+    <path fill="#3a4142" d="M930 228Q939 232 947 222Q939 224 935 219Q948 220 956 211Q966 202 980 206Q974 201 968 200Q984 197 992 206Q1005 206 1012 219C989 205 965 224 955 228Q940 235 930 228"/>
+    <path fill="#deac84" d="M965 263Q961 253 970 252Q980 253 974 264Q969 269 965 263"/>
+    <!-- A small thread of warm colour in the wind. -->
+    <path fill="#a35f47" d="M996 284Q1050 271 1087 296T1196 299Q1146 338 1087 314T1001 300Z"/>
+    <path fill="#d48b64" d="M993 290C1030 258 1066 269 1097 278S1153 271 1170 256C1151 294 1121 303 1081 294S1029 290 1003 300Z"/>
+    <path fill="#b87050" d="M952 281Q970 280 1005 270L1016 296Q986 310 957 298Z"/>
+    <path fill="#e2a176" d="M951 280Q969 283 1006 269L1011 281Q987 295 953 293Z"/>
+  </g>
+
+  <!-- Near bank and overhanging growth around the menu. -->
+  <path fill="#192e30" d="M0 527Q180 511 339 607T787 720H0Z"/>
+  <g fill="#263f3e">
+    <use xlink:href="#frond" transform="translate(440 668) rotate(-25) scale(1.46)"/>
+    <use xlink:href="#frond" transform="translate(497 692) rotate(23) scale(1.3)"/>
+    <use xlink:href="#frond" transform="translate(323 654) rotate(-71) scale(1.82)"/>
+  </g>
+  <path fill="#132324" d="M0 526C121 494 215 541 308 609C400 678 512 649 567 720H0Z"/>
+  <path fill="url(#shade)" d="M0 0H710V720H0Z"/>
+  <g fill="#112122">
+    <path d="M0 0H484Q442 34 410 25Q365 65 316 52Q285 85 247 73Q212 95 172 82Q148 115 116 107Q95 161 53 155Q47 210 0 228Z"/>
+    <use xlink:href="#vine" transform="translate(361 39) scale(.78)"/>
+    <use xlink:href="#vine" transform="translate(327 36) scale(.48)"/>
+    <use xlink:href="#vine" transform="translate(131 77) scale(.63)"/>
+    <use xlink:href="#vine" transform="translate(77 105) scale(1.32)"/>
+    <path d="M0 528Q100 518 138 572Q216 563 283 624Q382 629 407 690Q480 686 511 720H0Z"/>
+    <use xlink:href="#frond" transform="translate(120 592) rotate(-27) scale(1.26)"/>
+    <use xlink:href="#frond" transform="translate(203 605) rotate(19) scale(.9)"/>
+    <use xlink:href="#frond" transform="translate(361 686) rotate(18) scale(1.42)"/>
+  </g>
+  <path fill="none" stroke="#273c3e" stroke-width="3" d="M1004-20Q1177 131 1284 42M1062-22Q1183 131 1284 76"/>
+  <g fill="#283e3e">
+    <path d="M1111 0H1280V148Q1238 135 1231 94Q1185 102 1171 54Q1122 49 1111 0Z"/>
+    <use xlink:href="#vine" transform="translate(1188 40) scale(.79)"/>
+    <use xlink:href="#vine" transform="translate(1238 78) scale(1.15)"/>
+  </g>
+  <g fill="#e1e7d9" opacity=".48">
+    <circle cx="291" cy="128" r="1"/><circle cx="104" cy="284" r="1.4"/>
+    <circle cx="1114" cy="389" r="2"/><circle cx="1100" cy="396" r="1.3"/>
+    <circle cx="484" cy="469" r="1.4"/><circle cx="458" cy="146" r="1.8"/>
+    <circle cx="519" cy="392" r="2"/><circle cx="560" cy="362" r="1"/>
+    <circle cx="598" cy="515" r="1.3"/><circle cx="448" cy="545" r="1"/>
+    <circle cx="369" cy="587" r="2"/><circle cx="377" cy="579" r="1"/>
+  </g>
+</svg>

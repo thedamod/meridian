@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <title>Meridian</title>
+  <link rel="license" href="https://godotengine.org/license/">
+  $GODOT_HEAD_INCLUDE
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #090909;
+      --track: #344f5d;
+      --text: #edf3e7;
+      --accent: #9cbbe5;
+    }
+
+    html, body { margin: 0; width: 100%; height: 100%; }
+    body { overflow: hidden; background: var(--background); color: var(--text); font: 1rem system-ui, sans-serif; }
+    #canvas { display: block; image-rendering: pixelated; background: var(--background); touch-action: none; }
+    #canvas:focus-visible { outline: 1px solid var(--accent); outline-offset: -1px; }
+
+    #status {
+      image-rendering: pixelated;
+      position: absolute;
+      inset: 0;
+      margin: auto;
+      width: min(100vw, 177.7778vh);
+      height: min(56.25vw, 100vh);
+      display: grid;
+      grid-template-columns: 48% 1fr;
+      place-items: center;
+      text-align: center;
+      background: var(--background) url("$GODOT_SPLASH") center / contain no-repeat;
+    }
+
+    #status[hidden] { display: none; }
+
+    .loading-panel {
+      display: grid;
+      justify-items: center;
+      gap: clamp(0.4rem, 2vh, 0.875rem);
+      width: min(88%, 20rem);
+    }
+
+    #message {
+      margin: 0;
+      overflow-wrap: anywhere;
+      font: clamp(0.6875rem, 3vw, 0.8125rem)/1.5 ui-monospace, monospace;
+    }
+
+    progress {
+      width: min(100%, 10rem);
+      height: 0.125rem;
+      accent-color: var(--accent);
+    }
+
+    progress[value] { appearance: none; border: 0; background: var(--track); }
+    progress[value]::-webkit-progress-bar { background: var(--track); }
+    progress[value]::-webkit-progress-value { background: var(--accent); }
+    progress[value]::-moz-progress-bar { background: var(--accent); }
+
+    #status:has(progress[hidden]) {
+      grid-template-columns: 1fr;
+      background: var(--background);
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="canvas" aria-label="Meridian game">This browser does not support canvas.</canvas>
+  <div id="status">
+    <div class="loading-panel">
+      <img id="loading-icon" width="48" height="48" alt="" hidden>
+      <p id="message" role="status">Loading Meridian…</p>
+      <progress id="progress" aria-label="Downloading Meridian"></progress>
+    </div>
+  </div>
+  <noscript><style>#status { display: none; }</style>Enable JavaScript to play Meridian.</noscript>
+  <script>
+    const favicon = document.querySelector('link[rel="icon"]');
+    if (favicon) {
+      const loadingIcon = document.getElementById('loading-icon');
+      loadingIcon.src = favicon.href;
+      loadingIcon.hidden = false;
+    }
+  </script>
+  <script src="$GODOT_URL"></script>
+  <script>
+    const canvas = document.getElementById('canvas');
+    const statusOverlay = document.getElementById('status');
+    const message = document.getElementById('message');
+    const progress = document.getElementById('progress');
+
+    async function start() {
+      try {
+        if (typeof Engine === 'undefined' || Engine.getMissingFeatures({ threads: false }).length) {
+          throw new Error('Meridian needs a browser with WebGL 2 and WebAssembly.');
+        }
+        const engine = new Engine($GODOT_CONFIG);
+        // Shift+Tab leaves the canvas. In-game Tab opens the map.
+        canvas.addEventListener('keydown', (event) => {
+          if (event.key === 'Tab' && event.shiftKey) event.stopImmediatePropagation();
+        }, true);
+        await engine.startGame({
+          canvas,
+          onProgress: (current, total) => {
+            if (total > 0) {
+              progress.max = total;
+              progress.value = current;
+            }
+          },
+        });
+        statusOverlay.hidden = true;
+        if (window.self !== window.top && document.hasFocus()) canvas.focus({ preventScroll: true });
+      } catch (error) {
+        progress.hidden = true;
+        message.textContent = error.message || 'Unable to load Meridian. Reload the page to try again.';
+      }
+    }
+
+    start();
+  </script>
+</body>
+</html>
